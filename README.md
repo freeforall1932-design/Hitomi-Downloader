@@ -9,7 +9,7 @@ This checkout is kept as a technical reference. It is not an active development 
 
 - `src/`, `translation/`, and `imgs/` retain their paths from `Hitomi Downloader.tar`.
 - `snapshots/Hitomi-Downloader-master/` is the older ZIP snapshot, kept separate so it does not overwrite the main source tree. The original TAR and ZIP are no longer needed in the branch tree.
-- [`builds/`](builds/README.md) documents the separate `stable/` and `test/` Windows packages and how to restore their local executables. The [static build comparison](builds/reference/README.md) points to useful source and package inventories.
+- [`builds/`](builds/README.md) documents the separate `stable/` and `test/` Windows packages and how to restore their local executables. The [static build comparison](exe-reference/README.md) points to useful source and package inventories.
 
 [![GitHub release](https://img.shields.io/github/release/KurtBestor/Hitomi-Downloader.svg?logo=github)](https://github.com/KurtBestor/Hitomi-Downloader/releases/latest)
 [![GitHub downloads](https://img.shields.io/github/downloads/KurtBestor/Hitomi-Downloader/latest/total.svg?logo=github)](https://github.com/KurtBestor/Hitomi-Downloader/releases/latest)
