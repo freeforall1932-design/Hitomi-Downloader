@@ -34,7 +34,13 @@ python exe-reference/unpack.py
 
 The output goes under `exe-reference/payload/stable/` and `exe-reference/payload/test/`. Each has `pkg/` for the outer archive files and `pyz/` for the embedded Python blobs. Allow about 1 GB of free space for unpacking. The tool will not overwrite an existing output folder. The `payload/` output is ignored by Git and must be regenerated in a fresh clone; the inventories, unpacker, and checksum file remain available in Git. No GitHub Release or public binary download was created.
 
+## Readable bytecode
+
+See the [first-pass notes](READABLE.md) for symbol maps and disassembly of the GUI, UI, and search modules from both builds, plus the newer CLI and a small stable-build decompilation sample.
+
 ## Where to look for another project
+
+Start with the [URL-to-download walkthrough](DOWNLOAD-FLOW.md) and [source-to-package map](source-map.tsv) to distinguish checked-in adapters from package-only application code.
 
 - **Site adapters:** [`src/extractor/`](../src/extractor/) is the most useful source-level starting point. It shows how per-site adapters fit into a shared downloader interface. For a small example, start with [`file_downloader.py`](../src/extractor/file_downloader.py). Some shared modules imported by these adapters, including `downloader`, `downloader_v3`, and `utils`, appear in both binaries but are not standalone source files in this checkout.
 - **UI and localization:** [`translation/`](../translation/) holds help, changelogs, Qt strings, and app message catalogs. The binaries list `hitomi_downloader_ui` and `hitomi_downloader_log_ui`; the inventory shows what was bundled, not how the interfaces behave.
